@@ -1,5 +1,6 @@
 ![python](https://img.shields.io/badge/python-3.11-blue)
 ![license](https://img.shields.io/badge/License-GPLv3.0-green)
+[![doi](https://img.shields.io/badge/doi-10.1109/QAI63978.2025.00051-red)](https://doi.org/10.1109/QAI63978.2025.00051)
 
 # Ansatz Optimization using Simulated Annealing in Variational Quantum Algorithms for the TSP
 
